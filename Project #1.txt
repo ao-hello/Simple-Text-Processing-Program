@@ -1,0 +1,88 @@
+27.4 Project #1 - Problem 2: A Simple Text Processing Program
+
+In the text mining, the loaded text needs to be (pre-) processed before it can be used for information extraction. In this project, you will be asked to implement a simple text processing program.
+
+
+Your program should provide the following functionality:
+
+Load a text file based on the user input filename [You can safely assume that the number of lines in the file will not be more than 10]
+
+Count the number of words in the text [You can safely assume that the number of words will not be more than 100]
+
+Find the longest word that appears the last alphabetically
+
+Replace all non-alphabetical characters with whitespaces
+
+Group the words with the same length together and sort them alphabetically before outputting the sorted words to a text file, named "sorted.txt"
+
+
+When your program is run, it will first ask for an input of a filename. If the user enters a filename whose corresponding file does not exist, the program will output:
+File not found!
+
+and exit. Otherwise, the program will show the following menu repeatedly until user enters a 0
+
+
+--------------------------------------------------------------
+Please make your choice:
+0 - Exit
+1 - Word count
+2 - Find the longest word that appears the last alphabetically
+3 - Replace all none alphabetical characters with whitespaces and output the new text on screen
+4 - Output all words in order of their lengths and alphabetically
+--------------------------------------------------------------
+
+
+If the user enters a value other than 0, 1, 2, 3, or 4, the program will output:
+Please only enter 0, 1, 2, 3, or 4!
+
+then ask the user to enter an integer until the user enter a valid integer.
+
+If the user enters 0, the program will exit.
+If the user enters 1, the program will count the number of words in the text and output:
+The number of words in the text is <the number of the words found>
+
+If the user enters 2, the program will find the longest word that appears the last alphabetically from the text and output:
+The longest word that appears the last alphabetically is <the fond word>
+
+If the user enters 3, the program will replace all non-alphabetical characters with whitespaces and output the updated text
+
+If the user enters 4, the program will group the words based on their lengths and sort the words in each group (with the same length) in an ascending order alphabetically. The program will then output the sorted words (one word each line) to the file "sorted.txt".
+
+For example, given a text file, named "text1.txt" (also provided as a test file) with the following content:
+
+Dreaming of one day being as fearless as a mango.
+As friendly as a tomato. Merciless to chin & shirtfront.
+
+
+If the user enters 1, it will output to the screen:
+The number of words in the text is 19
+
+If the user enters 2, it will output to the screen:
+The longest word that appears the last alphabetically is shirtfront
+
+If the user enters 3, it will output to the screen:
+Dreaming of one day being as fearless as a mango
+As friendly as a tomato  Merciless to chin   shirtfront
+
+If the user enters 4, it will output to the "sorted.txt" with the following content:
+a
+a
+As
+as
+as
+as
+of
+to
+day
+one
+chin
+being
+mango
+tomato
+Dreaming
+fearless
+friendly
+Merciless
+shirtfront
+
+** Note that any hard code of the output will result in a zero for this project.**
